@@ -10,6 +10,7 @@ Yasmin Suellen Fernandes - 00122337
 
 
 Um jogo de plataforma com inimigos, contendo apenas uma fase.
+chegue até o final e colete a moeda de ouro
 
 Para executar/jogar o projeto:
 AD - anda pra trás/frente
